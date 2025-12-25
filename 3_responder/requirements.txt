@@ -1,0 +1,16 @@
+# Text-to-speech
+pyttsx3>=2.90
+pygame>=2.0.0
+
+# Alternative TTS engines
+gtts>=2.2.0  # Google Text-to-Speech
+playsound>=1.2.2  # Simple sound playing
+
+# Audio processing
+numpy>=1.21.0
+soundfile>=0.10.0
+
+# For virtual audio devices (VB-CABLE/VB-Audio)
+pyaudio>=0.2.11
+
+# Removed watchdog - using simple polling instead
